@@ -1,0 +1,6 @@
+
+__pycache__/
+*.pyc
+.env
+vendor_memory.json
+.ipynb_checkpoints/
